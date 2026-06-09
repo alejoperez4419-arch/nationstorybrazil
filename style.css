@@ -17,7 +17,6 @@ body {
     overflow-x: hidden;
     background:
         linear-gradient(135deg, #002c8f 0%, #00184d 100%);
-    color: #fff;
     background-image: url(Fondo.png);
     background-repeat: no-repeat;
     background-size: cover;
@@ -244,6 +243,6 @@ p {
     p {
         font-size: 14px;
         color: black;
-        font-weight: bold;
+
     }
 }
